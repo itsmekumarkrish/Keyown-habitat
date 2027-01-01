@@ -4,4 +4,24 @@
     <loc>https://www.keyownhabitat.com/</loc>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://www.keyownhabitat.com/careers.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.keyownhabitat.com/privacy.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.keyownhabitat.com/terms.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.keyownhabitat.com/refund.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.keyownhabitat.com/security.html</loc>
+    <priority>0.3</priority>
+  </url>
 </urlset>

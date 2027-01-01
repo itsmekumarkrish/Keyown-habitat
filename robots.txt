@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /hrdashboard/
+Disallow: /scratch/
 
 Sitemap: https://www.keyownhabitat.com/sitemap.xml
