@@ -1,4 +1,11 @@
 (function () {
+  const API_ENDPOINT =
+    window.location.hostname === 'keyownhabitat.com' ||
+    window.location.hostname === 'www.keyownhabitat.com' ||
+    window.location.hostname.endsWith('.github.io')
+      ? 'https://keyown-habitat.itsmekumarkrish.workers.dev/api/offer-inquiry'
+      : '/api/offer-inquiry';
+
   function getFlyerSource() {
     const params = new URLSearchParams(window.location.search);
     return (params.get('src') || params.get('source') || 'ny2027').trim().slice(0, 60) || 'ny2027';
@@ -310,7 +317,7 @@
     submitBtnLabel.textContent = 'Submitting…';
 
     try {
-      const response = await fetch('/api/offer-inquiry', {
+      const response = await fetch(API_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
@@ -373,7 +380,7 @@
     callSlotStatus.classList.add('is-hidden');
 
     try {
-      const response = await fetch('/api/offer-inquiry', {
+      const response = await fetch(API_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
