@@ -74,6 +74,11 @@ app.get('/hrdashboard', (req, res) => {
     res.sendFile(path.join(__dirname, 'hrdashboard', 'index.html'));
 });
 
+// Clean route for the New Year 2027 QR Flyer Offer Form
+app.get('/offer', (req, res) => {
+    res.sendFile(path.join(__dirname, 'offer.html'));
+});
+
 // Ensure uploads directory exists (it's in .gitignore so Render won't have it)
 const uploadsDir = path.join(__dirname, 'uploads');
 if (!fs.existsSync(uploadsDir)) {
@@ -592,6 +597,22 @@ app.post('/api/assessment', upload.none(), async (req, res) => {
     } catch (error) {
         console.error('Assessment Error:', error);
         res.status(500).json({ error: 'Failed to process request.' });
+    }
+});
+
+// ─── New Year 2027 QR Flyer Offer Endpoint ──────────────────────────────────
+const { processOfferInquiry } = require('./lib/offerInquiry');
+app.post('/api/offer-inquiry', async (req, res) => {
+    try {
+        const result = await processOfferInquiry({
+            method: req.method,
+            body: req.body,
+            env: process.env
+        });
+        res.status(result.status).json(result.payload);
+    } catch (error) {
+        console.error('Offer Inquiry Error:', error);
+        res.status(500).json({ success: false, error: 'Failed to process inquiry.' });
     }
 });
 

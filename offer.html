@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyOwn Habitat | New Year 2027 HOS Offer</title>
+    <meta name="description" content="Connect with KeyOwn Habitat for the New Year 2027 HOS Offer — curated opportunities, faster value realisation, and expert advisory support.">
+    <meta name="theme-color" content="#0c2340">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="/offer.css?v=1">
+</head>
+<body>
+    <main class="offer-page">
+        <div class="offer-card">
+            <!-- Form Steps 1 & 2 -->
+            <div id="offer-form-shell">
+                <header class="offer-header">
+                    <div class="offer-header-top">
+                        <img src="/logo-footer-user2.png" alt="KeyOwn Habitat" class="offer-logo-light">
+                        <span class="offer-badge">New Year 2027 Offer</span>
+                    </div>
+
+                    <div class="offer-trust-strip">
+                        Up to 25% ROI* &bull; In Just 45 Days &bull; Limited Period Offer
+                    </div>
+
+                    <div class="offer-progress" aria-live="polite">
+                        <div class="offer-progress-meta">
+                            <span class="offer-progress-label" id="progress-label">Step 1 of 2 — Your Details</span>
+                            <span class="offer-progress-pct" id="progress-pct">50%</span>
+                        </div>
+                        <div class="offer-progress-track">
+                            <div class="offer-progress-fill" id="progress-fill" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="offer-body">
+                    <!-- STEP 1: Contact & City -->
+                    <form id="offer-step-1" class="offer-stack" novalidate>
+                        <div class="offer-field">
+                            <label for="offer-name" class="offer-label">Full Name</label>
+                            <input
+                                id="offer-name"
+                                type="text"
+                                class="offer-input"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required
+                            >
+                        </div>
+
+                        <div class="offer-field">
+                            <label for="offer-phone" class="offer-label">Mobile / WhatsApp Number</label>
+                            <div class="offer-input-group">
+                                <span class="offer-input-addon offer-input-addon-left">+91</span>
+                                <input
+                                    id="offer-phone"
+                                    type="tel"
+                                    inputmode="numeric"
+                                    maxlength="10"
+                                    pattern="[0-9]{10}"
+                                    class="offer-input"
+                                    placeholder="10-digit mobile number"
+                                    autocomplete="tel-national"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="offer-field">
+                            <label for="offer-email" class="offer-label">Email ID</label>
+                            <input
+                                id="offer-email"
+                                type="email"
+                                class="offer-input"
+                                placeholder="you@example.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                        <div class="offer-field">
+                            <span class="offer-label">City</span>
+                            <div class="offer-segmented" role="radiogroup" aria-label="Select city">
+                                <button type="button" class="offer-seg-btn is-active" data-city="Bengaluru" aria-checked="true">Bengaluru</button>
+                                <button type="button" class="offer-seg-btn" data-city="Other" aria-checked="false">Other</button>
+                            </div>
+                        </div>
+
+                        <div class="offer-field is-hidden" id="other-city-wrap">
+                            <label for="offer-other-city" class="offer-label">Enter Your City</label>
+                            <input
+                                id="offer-other-city"
+                                type="text"
+                                class="offer-input"
+                                placeholder="e.g. Shivamogga, Mangaluru, Hyderabad"
+                            >
+                        </div>
+
+                        <div id="step1-error" class="offer-error is-hidden" role="alert"></div>
+
+                        <button type="submit" class="offer-btn-primary">
+                            <span>Continue</span>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </button>
+
+                        <p class="offer-footnote">Takes under 30 seconds &bull; Expert advisory support</p>
+                    </form>
+
+                    <!-- STEP 2: Programme Interest & Optional Notes -->
+                    <form id="offer-step-2" class="offer-stack is-hidden" novalidate>
+                        <div class="offer-recap">
+                            <div>
+                                <strong id="recap-name">Guest</strong> &bull; <span id="recap-city">Bengaluru</span>
+                            </div>
+                            <button type="button" id="edit-step1-btn" class="offer-recap-edit">Edit</button>
+                        </div>
+
+                        <!-- Honeypot field -->
+                        <div class="offer-hp" aria-hidden="true">
+                            <label for="offer-website">Website</label>
+                            <input id="offer-website" type="text" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="offer-field">
+                            <div class="offer-label-row">
+                                <label for="offer-amount" class="offer-label">Planned Participation (₹)</label>
+                                <span class="offer-hint">Tap or enter amount</span>
+                            </div>
+                            <div class="offer-pill-grid" id="slab-grid">
+                                <button type="button" class="offer-pill-btn" data-amount="50000">₹50,000</button>
+                                <button type="button" class="offer-pill-btn" data-amount="70000">₹70,000</button>
+                                <button type="button" class="offer-pill-btn" data-amount="140000">₹1,40,000</button>
+                                <button type="button" class="offer-pill-btn" data-amount="350000">₹3,50,000</button>
+                            </div>
+                            <div class="offer-input-group" style="margin-top: 2px;">
+                                <span class="offer-input-addon offer-input-addon-left">₹</span>
+                                <input
+                                    id="offer-amount"
+                                    type="text"
+                                    inputmode="numeric"
+                                    maxlength="10"
+                                    class="offer-input"
+                                    placeholder="Enter amount (min ₹9,999)"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Live Indicative 45-Day Returns Preview -->
+                        <div class="offer-estimate-card" id="estimate-card" aria-live="polite">
+                            <div class="offer-estimate-top">
+                                <span class="offer-estimate-badge">45-Day Indicative Projection</span>
+                                <span class="offer-estimate-rate">Up to 25% ROI*</span>
+                            </div>
+                            <div class="offer-estimate-grid">
+                                <div>
+                                    <div class="offer-estimate-key">Up to Achievable Return*</div>
+                                    <div class="offer-estimate-gain" id="est-gain">+₹17,500</div>
+                                </div>
+                                <div style="text-align: right;">
+                                    <div class="offer-estimate-key">Total Indicative Value*</div>
+                                    <div class="offer-estimate-total" id="est-total">₹87,500</div>
+                                </div>
+                            </div>
+                            <div class="offer-estimate-note">
+                                *Up to 25% in 45 days may be achievable. Subject to eligibility &amp; programme agreement terms.
+                            </div>
+                        </div>
+
+                        <div class="offer-field">
+                            <label for="offer-timeline" class="offer-label">When would you like to connect?</label>
+                            <select id="offer-timeline" class="offer-select">
+                                <option value="Immediately (New Year Offer)">Immediately (New Year Offer)</option>
+                                <option value="This Week">This Week</option>
+                                <option value="Within 1 Month">Within 1 Month</option>
+                            </select>
+                        </div>
+
+                        <div class="offer-field">
+                            <div class="offer-label-row">
+                                <label for="offer-notes" class="offer-label">Additional Notes / Questions</label>
+                                <span class="offer-hint">Optional</span>
+                            </div>
+                            <textarea
+                                id="offer-notes"
+                                class="offer-textarea"
+                                rows="3"
+                                maxlength="400"
+                                placeholder="e.g. Preferred callback time, sample agreement request, or any question..."
+                            ></textarea>
+                            <div class="offer-char-count" id="notes-count">0 / 400</div>
+                        </div>
+
+                        <div id="step2-error" class="offer-error is-hidden" role="alert">
+                            <div id="step2-error-text"></div>
+                            <a id="fallback-email-link" href="mailto:hello@keyownhabitat.com" class="offer-error-link">
+                                Email us at hello@keyownhabitat.com instead
+                            </a>
+                        </div>
+
+                        <div class="offer-actions">
+                            <button type="button" id="back-btn" class="offer-btn-secondary">Back</button>
+                            <button type="submit" id="submit-btn" class="offer-btn-primary">
+                                <span id="submit-btn-label">Submit &amp; Connect</span>
+                                <svg id="submit-btn-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f3d47d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20 6 9 17l-5-5"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <p class="offer-footnote">*Terms &amp; eligibility conditions apply. Subject to agreement terms.</p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- STEP 3: Confirmation Screen with 2 Engagement Buttons -->
+            <section id="offer-success" class="offer-success is-hidden">
+                <img src="/flyer-qr/logo-offer-dark.png" alt="KeyOwn Habitat" class="offer-logo-dark">
+
+                <div class="offer-check-circle" aria-hidden="true">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                </div>
+
+                <h1 class="offer-success-title" id="success-title">Thank You!</h1>
+                <p class="offer-success-sub" id="success-sub">
+                    Your New Year 2027 HOS Offer inquiry has been received.
+                </p>
+
+                <div class="offer-ref-pill">
+                    <span>Reference ID:</span>
+                    <strong id="success-ref">KOH-2027-0000</strong>
+                </div>
+
+                <div class="offer-summary-card">
+                    <div class="offer-summary-row">
+                        <span class="offer-summary-key">Name</span>
+                        <span class="offer-summary-val" id="sum-name">-</span>
+                    </div>
+                    <div class="offer-summary-row">
+                        <span class="offer-summary-key">City</span>
+                        <span class="offer-summary-val" id="sum-city">-</span>
+                    </div>
+                    <div class="offer-summary-row">
+                        <span class="offer-summary-key">Participation</span>
+                        <span class="offer-summary-val" id="sum-slab">-</span>
+                    </div>
+                    <div class="offer-summary-row">
+                        <span class="offer-summary-key">45-Day Est. (Up to 25%*)</span>
+                        <span class="offer-summary-val" id="sum-estimate">-</span>
+                    </div>
+                    <div class="offer-summary-row">
+                        <span class="offer-summary-key">Timeline</span>
+                        <span class="offer-summary-val" id="sum-timeline">-</span>
+                    </div>
+                    <div class="offer-summary-row is-hidden" id="sum-notes-row">
+                        <span class="offer-summary-key">Notes</span>
+                        <span class="offer-summary-val" id="sum-notes">-</span>
+                    </div>
+                </div>
+
+                <!-- 2 Engagement Buttons: Schedule Call + Visit Website -->
+                <div class="offer-success-actions">
+                    <button type="button" id="schedule-call-toggle" class="offer-btn-primary">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>Schedule a Call</span>
+                    </button>
+
+                    <a href="/" class="offer-btn-schedule">
+                        <span>Explore keyownhabitat.com</span>
+                    </a>
+                </div>
+
+                <!-- Inline Callback Slot Picker -->
+                <div id="call-scheduler-box" class="offer-call-box is-hidden">
+                    <div class="offer-call-title">Pick your preferred callback slot</div>
+                    <div class="offer-slot-grid" id="call-slot-grid">
+                        <button type="button" class="offer-slot-btn is-active" data-slot="Call ASAP (Today)">ASAP (Today)</button>
+                        <button type="button" class="offer-slot-btn" data-slot="Morning (10 AM – 1 PM)">Morning (10–1)</button>
+                        <button type="button" class="offer-slot-btn" data-slot="Afternoon (2 PM – 5 PM)">Afternoon (2–5)</button>
+                        <button type="button" class="offer-slot-btn" data-slot="Evening (5 PM – 8 PM)">Evening (5–8)</button>
+                    </div>
+                    <button type="button" id="confirm-call-btn" class="offer-btn-primary">Confirm Call Slot</button>
+                    <div id="call-slot-status" class="offer-call-status is-hidden"></div>
+                </div>
+
+                <p class="offer-disclaimer">*Terms and eligibility conditions apply. ROI is up to 25% and may vary based on programme and individual cases.</p>
+                <button type="button" id="reset-btn" class="offer-reset-link">Submit another inquiry</button>
+            </section>
+        </div>
+
+        <footer class="offer-footer-meta">
+            KeyOwn Habitat &bull; <a href="/">Visit keyownhabitat.com</a> &bull; hello@keyownhabitat.com
+        </footer>
+    </main>
+
+    <script src="/offer.js?v=1"></script>
+</body>
+</html>
