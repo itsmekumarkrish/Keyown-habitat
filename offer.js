@@ -29,7 +29,6 @@
         `City: ${data.city}`,
         `Participation: ${data.slab}`,
         data.estimateText ? `45-Day Est.: ${data.estimateText}` : '',
-        `Timeline: ${data.timeline}`,
         data.notes ? `Notes: ${data.notes}` : ''
       ]
         .filter(Boolean)
@@ -73,7 +72,6 @@
   const recapCity = document.getElementById('recap-city');
   const editStep1Btn = document.getElementById('edit-step1-btn');
   const backBtn = document.getElementById('back-btn');
-  const timelineSelect = document.getElementById('offer-timeline');
   const notesInput = document.getElementById('offer-notes');
   const notesCount = document.getElementById('notes-count');
   const amountInput = document.getElementById('offer-amount');
@@ -93,7 +91,6 @@
   const sumCity = document.getElementById('sum-city');
   const sumSlab = document.getElementById('sum-slab');
   const sumEstimate = document.getElementById('sum-estimate');
-  const sumTimeline = document.getElementById('sum-timeline');
   const sumNotesRow = document.getElementById('sum-notes-row');
   const sumNotes = document.getElementById('sum-notes');
 
@@ -305,7 +302,6 @@
       amount: amountNum,
       slab: formattedAmount,
       estimateText,
-      timeline: timelineSelect.value,
       notes: notesInput.value.trim().slice(0, 400),
       source: flyerSource,
       website: websiteInput.value
@@ -346,7 +342,6 @@
       sumCity.textContent = payload.city;
       sumSlab.textContent = payload.slab;
       sumEstimate.textContent = payload.estimateText;
-      sumTimeline.textContent = payload.timeline;
       if (payload.notes) {
         sumNotes.textContent = payload.notes;
         sumNotesRow.classList.remove('is-hidden');
